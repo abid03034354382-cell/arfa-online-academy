@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arfa Online Quran Academy</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="assets/images/logo.png" alt="Arfa Logo" class="nav-logo">
+                <span data-en="Arfa Quran Academy" data-ur="عرفہ قرآن اکیڈمی">Arfa Quran Academy</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home" class="active" data-en="Home" data-ur="ہوم" data-ar="الرئيسية">Home</a></li>
+                <li><a href="#courses" data-en="Courses" data-ur="کورسز" data-ar="الدورات">Courses</a></li>
+                <li><a href="#environment" data-en="Gallery" data-ur="گیلری" data-ar="المعرض">Gallery</a></li>
+                <li><a href="#about" data-en="About Us" data-ur="ہمارے بارے میں" data-ar="معلومات عنا">About Us</a></li>
+                <li><a href="#contact" data-en="Contact" data-ur="رابطہ" data-ar="اتصل بنا">Contact</a></li>
+                <li class="lang-dropdown">
+                    <button class="lang-toggle" id="lang-btn"><i class="fa-solid fa-globe"></i> English</button>
+                    <div class="lang-menu">
+                        <a href="#" data-lang="en">English</a>
+                        <a href="#" data-lang="ur">اردو</a>
+                        <a href="#" data-lang="ar">العربية</a>
+                    </div>
+                </li>
+            </ul>
+
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main id="main-content">
+        <!-- Home Section with Hero and Teachings List -->
+        <section id="home" class="section active-section">
+            <div class="hero-section">
+                <div class="hero-content">
+                    <h1 class="fade-in-up" data-en="Learn Quran with Tajweed Online"
+                        data-ur="آن لائن تجوید کے ساتھ قرآن سیکھیں" data-ar="تعلم القرآن بالتجويد عبر الإنترنت">Learn
+                        Quran with Tajweed Online</h1>
+                    <p class="fade-in-up delay-1"
+                        data-en="Welcome to Arfa Online Quran Academy. Start your journey of learning the Book of Allah with our expert tutors."
+                        data-ur="عرفہ آن لائن قرآن اکیڈمی میں خوش آمدید۔ ماہر اساتذہ کے ساتھ اللہ کی کتاب سیکھنے کے سفر کا آغاز کریں۔"
+                        data-ar="مرحبًا بكم في أكاديمية عرفة للقرآن عبر الإنترنت. ابدأ رحلتك في تعلم كتاب الله مع معلمينا الخبراء.">
+                        Welcome to Arfa Online Quran Academy. Start your journey of learning the Book of Allah with our
+                        expert tutors.</p>
+                    <div class="hero-buttons fade-in-up delay-2">
+                        <button class="btn btn-primary" onclick="showSection('courses')" data-en="Start Learning"
+                            data-ur="سیکھنا شروع کریں" data-ar="ابدأ التعلم">Start Learning</button>
+                        <button class="btn btn-secondary" onclick="showSection('contact')" data-en="Free Trial"
+                            data-ur="فری ٹرائل" data-ar="نسخة تجريبية مجانية">Free Trial</button>
+                    </div>
+                </div>
+                <div class="hero-graphics fade-in">
+                    <!-- Decorative Islamic Pattern / Image placeholder -->
+                    <div class="islamic-pattern"></div>
+                    <div class="glowing-circle"></div>
+                    <i class="fa-solid fa-mosque hero-icon"></i>
+                </div>
+            </div>
+
+            <!-- Teachings List (Home Page) -->
+            <div class="services-section" style="margin-top: 4rem; padding-bottom: 2rem;">
+                <h2 class="section-title text-center" data-en="Our Teachings" data-ur="ہماری تعلیمات"
+                    data-ar="تعاليمنا">Our Teachings</h2>
+                <div class="services-intro text-center">
+                    <p data-en="We will teach you all of the following. Whatever you wish to learn, you can learn with us under the guidance of expert tutors."
+                        data-ur="ہم آپ کو مندرجہ ذیل تمام چیزیں پڑھائیں گے۔ آپ جو بھی پڑھنا چاہتے ہیں، ہم سے پڑھ سکتے ہیں۔"
+                        data-ar="سنعلمك كل ما يلي. كل ما ترغب في تعلمه، يمكنك تعلمه معنا تحت إشراف معلمين خبراء.">
+                        We will teach you all of the following. Whatever you wish to learn, you can learn with us under
+                        the guidance of expert tutors.
+                    </p>
+                </div>
+
+                <div class="services-list-container">
+                    <!-- English Column -->
+                    <div class="services-col english-col">
+                        <h3 class="col-title">Teachings</h3>
+                        <ul class="services-list en-list">
+                            <li><i class="fa-solid fa-check-circle"></i> Online Quran</li>
+                            <li><i class="fa-solid fa-check-circle"></i> Noorani Qaida</li>
+                            <li><i class="fa-solid fa-check-circle"></i> Nazra Quran</li>
+                            <li><i class="fa-solid fa-check-circle"></i> Hifz-e-Quran</li>
+                            <li><i class="fa-solid fa-check-circle"></i> Translation of Quran Majeed</li>
+                            <li><i class="fa-solid fa-check-circle"></i> Tafseer</li>
+                            <li><i class="fa-solid fa-check-circle"></i> Kalimas</li>
+                            <li><i class="fa-solid fa-check-circle"></i> Namaz</li>
+                        </ul>
+                    </div>
+
+                    <!-- Urdu Column -->
+                    <div class="services-col urdu-col" dir="rtl">
+                        <h3 class="col-title" style="font-family: var(--font-ur);">تعلیمات</h3>
+                        <ul class="services-list ur-list">
+                            <li><i class="fa-solid fa-check-circle"></i> آن لائن قرآن</li>
+                            <li><i class="fa-solid fa-check-circle"></i> نورانی قاعدہ</li>
+                            <li><i class="fa-solid fa-check-circle"></i> ناظرہ قرآن</li>
+                            <li><i class="fa-solid fa-check-circle"></i> حفظِ قرآن</li>
+                            <li><i class="fa-solid fa-check-circle"></i> قرآن مجید کا ترجمہ</li>
+                            <li><i class="fa-solid fa-check-circle"></i> تفسیرِ قرآن</li>
+                            <li><i class="fa-solid fa-check-circle"></i> کلمہ</li>
+                            <li><i class="fa-solid fa-check-circle"></i> نماز</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- About Us Section -->
+            <div id="about" class="about-section" style="margin-top: 4rem; padding-bottom: 4rem;">
+                <h2 class="section-title text-center" data-en="About Us" data-ur="ہمارے بارے میں" data-ar="معلومات عنا">
+                    About Us</h2>
+                <div class="about-container text-center"
+                    style="max-width: 800px; margin: 0 auto; background: var(--bg-card); padding: 3rem; border-radius: var(--border-radius); border: 1px solid rgba(255, 255, 255, 0.05); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); backdrop-filter: blur(10px);">
+                    <p style="font-size: 1.25rem; line-height: 1.8; color: var(--text-main);"
+                        data-en="Alhamdulillah, here at our academy, students from both inside and outside the country are taught Online Quran, Noorani Qaida, and all these subjects systematically and with complete satisfaction. So come and take advantage of our teachings and our academy, and get Quranic education from the comfort of your home."
+                        data-ur="الحمدللہ ہمارے ہاں اندرون اور بیرون دونوں جگہوں پر طالب علموں کو آن لائن قرآن، نورانی قاعدہ، اور یہ ساری چیزیں باقاعدہ پڑھائی جاتی ہیں۔ اور تسلی بخش پڑھائی جاتی ہیں۔ تو آپ حضرات بھی آئیں اور ہماری تعلیمات سے اور ہماری اس اکیڈمی سے فائدہ اٹھائیں اور گھر بیٹھے قرآن کی تعلیم حاصل کریں۔"
+                        data-ar="الحمد لله، هنا في أكاديميتنا، يتم تدريس الطلاب من داخل وخارج البلاد القرآن الكريم عبر الإنترنت، والقاعدة النورانية، وكل هذه المواد بشكل منهجي وبكل رضا. لذا تفضلوا واستفيدوا من تعاليمنا وأكاديميتنا، واحصلوا على التعليم القرآني وأنتم في منازلكم.">
+                        Alhamdulillah, here at our academy, students from both inside and outside the country are taught
+                        Online Quran, Noorani Qaida, and all these subjects systematically and with complete
+                        satisfaction. So come and take advantage of our teachings and our academy, and get Quranic
+                        education from the comfort of your home.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Dashboard -->
+        <section id="courses" class="courses-section section">
+            <h2 class="section-title text-center" data-en="Our Comprehensive Syllabus" data-ur="ہمارا جامع نصاب"
+                data-ar="منهجنا الشامل">Our
+                Comprehensive Syllabus</h2>
+            <div class="grid-container">
+                <!-- Noorani Qaida Card -->
+                <div class="course-card" onclick="openCourse('qaida')">
+                    <div class="card-icon"><i class="fa-solid fa-book-open"></i></div>
+                    <h3 data-en="Noorani Qaida" data-ur="نورانی قاعدہ" data-ar="القاعدة النورانية">Noorani Qaida</h3>
+                    <p data-en="Colorful Tajweedi Qaida for beginners."
+                        data-ur="ابتدائی طلباء کے لیے رنگین تجویدی قاعدہ۔"
+                        data-ar="القاعدة التجويدية الملونة للمبتدئين.">Colorful Tajweedi Qaida for beginners.</p>
+                </div>
+
+                <!-- Quran Majeed Card -->
+                <div class="course-card" onclick="openCourse('quran')">
+                    <div class="card-icon"><i class="fa-solid fa-book-quran"></i></div>
+                    <h3 data-en="Quran Majeed" data-ur="قرآن مجید" data-ar="القرآن المجيد">Quran Majeed</h3>
+                    <p data-en="16 Lines Tajweedi Quran for recitation."
+                        data-ur="تلاوت کے لیے 16 لائنوں والا تجویدی قرآن۔"
+                        data-ar="القرآن التجويدي ذو الـ 16 سطرًا للتلاوة.">16 Lines Tajweedi Quran for recitation.</p>
+                </div>
+
+                <!-- Namaz Card -->
+                <div class="course-card" onclick="openCourse('namaz')">
+                    <div class="card-icon"><i class="fa-solid fa-person-praying"></i></div>
+                    <h3 data-en="Namaz-e-Hanafi" data-ur="نماز حنفی" data-ar="الصلاة الحنفية">Namaz-e-Hanafi</h3>
+                    <p data-en="Learn the complete method of Salah with translation."
+                        data-ur="ترجمہ کے ساتھ مکمل طریقہ نماز سیکھیں۔"
+                        data-ar="تعلم الطريقة الكاملة للصلاة مع الترجمة.">Learn the complete method of Salah with
+                        translation.</p>
+                </div>
+
+                <!-- 6 Kalimas Card -->
+                <div class="course-card" onclick="openCourse('kalimas')">
+                    <div class="card-icon"><i class="fa-solid fa-star-and-crescent"></i></div>
+                    <h3 data-en="6 Kalimas" data-ur="چھ کلمے" data-ar="الكلمات الست">6 Kalimas</h3>
+                    <p data-en="Memorize the fundamental beliefs of Islam." data-ur="اسلام کے بنیادی عقائد یاد کریں۔"
+                        data-ar="احفظ المعتقدات الأساسية للإسلام.">
+                        Memorize the fundamental beliefs of Islam.</p>
+                </div>
+
+                <!-- Duas Card -->
+                <div class="course-card" onclick="openCourse('duas')">
+                    <div class="card-icon"><i class="fa-solid fa-hands-praying"></i></div>
+                    <h3 data-en="Masnoon Duas" data-ur="مسنون دعائیں" data-ar="الأدعية المأثورة">Masnoon Duas</h3>
+                    <p data-en="Daily life supplications for kids." data-ur="بچوں کے لیے روزمرہ کی دعائیں۔"
+                        data-ar="أدعية الحياة اليومية للأطفال.">Daily life
+                        supplications for kids.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Islamic Environment Section -->
+        <section id="environment" class="environment-section section">
+            <h2 class="section-title text-center" data-en="Islamic Environment" data-ur="اسلامی ماحول"
+                data-ar="البيئة الإسلامية">Islamic
+                Environment</h2>
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <img src="assets/images/quran.png" alt="Holy Quran">
+                    <div class="gallery-overlay">
+                        <h3 data-en="Holy Quran" data-ur="قرآن مجید" data-ar="القرآن الكريم">Holy Quran</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/madina.png" alt="Madina Munawwara">
+                    <div class="gallery-overlay">
+                        <h3 data-en="Madina Munawwara" data-ur="مدینہ منورہ" data-ar="المدينة المنورة">Madina Munawwara
+                        </h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/masjid.png" alt="Beautiful Masjid">
+                    <div class="gallery-overlay">
+                        <h3 data-en="Beautiful Masjid" data-ur="خوبصورت مسجد" data-ar="مسجد جميل">Beautiful Masjid</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/madrasa.png" alt="Islamic Madrasa">
+                    <div class="gallery-overlay">
+                        <h3 data-en="Learning Environment" data-ur="تعلیمی ماحول" data-ar="بيئة التعلم">Learning
+                            Environment</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Content Containers (Hidden by default) -->
+        <section id="course-content-area" class="section">
+            <button class="back-btn" onclick="showSection('courses')">
+                <i class="fa-solid fa-arrow-left"></i> <span data-en="Back to Courses" data-ur="کورسز پر واپس جائیں"
+                    data-ar="العودة إلى الدورات">Back to Courses</span>
+            </button>
+            <div id="dynamic-content"></div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <h2 class="section-title text-center" data-en="Contact Us" data-ur="ہم سے رابطہ کریں" data-ar="اتصل بنا">
+                Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-info course-card">
+                    <h3 data-en="Get in Touch" data-ur="رابطہ کی معلومات" data-ar="تواصل معنا">Get in Touch</h3>
+                    <p data-en="Join Arfa Online Quran Academy today and start your blessed journey."
+                        data-ur="آج ہی عرفہ آن لائن قرآن اکیڈمی میں شامل ہوں اور اپنے بابرکت سفر کا آغاز کریں۔"
+                        data-ar="انضم إلى أكاديمية عرفة للقرآن الكريم اليوم وابدأ رحلتك المباركة.">Join
+                        Arfa Online Quran Academy today and start your blessed journey.</p>
+
+                    <ul class="contact-details">
+                        <li>
+                            <i class="fa-brands fa-whatsapp contact-icon"></i>
+                            <div>
+                                <strong>WhatsApp</strong>
+                                <p dir="ltr">+92 300 1234567</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone contact-icon"></i>
+                            <div>
+                                <strong data-en="Phone" data-ur="فون" data-ar="الهاتف">Phone</strong>
+                                <p dir="ltr">+92 300 1234567</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope contact-icon"></i>
+                            <div>
+                                <strong data-en="Email" data-ur="ای میل" data-ar="البريد الإلكتروني">Email</strong>
+                                <p>info@arfaquranacademy.com</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-location-dot contact-icon"></i>
+                            <div>
+                                <strong data-en="Address" data-ur="پتہ" data-ar="العنوان">Address</strong>
+                                <p data-en="Lahore, Pakistan (Online Worldwide)"
+                                    data-ur="لاہور، پاکستان (آن لائن دنیا بھر میں)"
+                                    data-ar="لاهور، باكستان (عبر الإنترنت حول العالم)">Lahore, Pakistan (Online
+                                    Worldwide)
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-socials">
+            <a href="#" class="social-icon whatsapp" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="#" class="social-icon facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon instagram" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-icon twitter" title="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+        <div class="footer-content">
+            <p>&copy; 2026 Arfa Online Quran Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
